@@ -1,0 +1,248 @@
+@font-face {
+  font-family: Aref;
+  src: url("fonts/aref.woff2");
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: Tajawal;
+  src: url("fonts/tajawal.woff2");
+}
+
+@font-face {
+  font-family: Tajawal;
+  src: url("fonts/tajawal-bold.woff2");
+  font-weight: bold;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-block: 14px;
+  display: flex;
+  background: #dae8e3;
+  color: #144e48;
+  font: 18px Tajawal, Tahoma, sans-serif;
+}
+
+main {
+  width: min(520px, 100% - 28px);
+  margin: auto;
+  padding: 28px 32px;
+  background: #fffdf5;
+  box-shadow: 4px 6px #adc9be;
+  border-top: 6px solid #144e48;
+}
+
+a {
+  color: inherit;
+}
+
+b {
+  font: bold 36px/1.1 Aref, serif;
+}
+
+.home {
+  width: min(760px, 100% - 28px);
+  text-align: center;
+  padding: 48px 36px;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  font-size: 22px;
+  margin: 0;
+}
+
+.logo b {
+  display: block;
+  font-size: 80px;
+  margin-top: -0.15em;
+}
+
+.home p {
+  margin: 32px 0 18px;
+}
+
+nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  border-top: 2px dashed #a7b9ae;
+  padding-top: 24px;
+}
+
+nav a {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 16px;
+  text-align: right;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: bold;
+  border: 1px solid #92aba4;
+  border-radius: 5px;
+}
+
+nav img {
+  width: 52px;
+}
+
+nav a::after {
+  content: "←";
+  margin-right: auto;
+}
+
+nav a:hover, button[type="reset"]:hover {
+  background: #ffedcf;
+}
+
+small {
+  display: block;
+  color: #496962;
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 1.6;
+}
+
+header, label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+header {
+  flex-wrap: wrap;
+  border-bottom: 2px dashed #a7b9ae;
+  padding-bottom: 16px;
+}
+
+header a {
+  font-size: 16px;
+  line-height: 44px;
+}
+
+h1 {
+  font-size: 24px;
+  margin: 22px 0;
+}
+
+label {
+  margin-bottom: 14px;
+}
+
+input, select, button {
+  min-height: 46px;
+  padding: 8px;
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #92aba4;
+  border-radius: 4px;
+}
+
+input, select {
+  width: 43%;
+  min-width: 0;
+  text-align: center;
+}
+
+input {
+  direction: ltr;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 10px;
+  margin-top: 22px;
+}
+
+button {
+  background: #144e48;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #21685e;
+}
+
+button[type="reset"] {
+  background: transparent;
+  color: #144e48;
+}
+
+output:not(:empty) {
+  display: block;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 2px dashed #a7b9ae;
+  text-align: center;
+  white-space: pre-line;
+  line-height: 1.7;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+:focus-visible {
+  outline: 3px solid #ad5a09;
+  outline-offset: 3px;
+}
+
+@media (max-width: 720px) {
+  .home {
+    max-width: 480px;
+    padding: 32px 18px;
+  }
+
+  nav {
+    grid-template-columns: 1fr;
+  }
+
+  nav a {
+    padding: 16px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  main { padding: 16px; }
+  .logo { font-size: 18px; gap: 12px; }
+  .logo img { width: 90px; }
+  .logo b { font-size: 62px; }
+  header b { font-size: 30px; }
+  header { padding-bottom: 6px; }
+  h1 { margin: 16px 0; font-size: 21px; }
+  nav a { font-size: 20px; gap: 10px; }
+  nav img { width: 40px; }
+  small { font-size: 15px; }
+  .actions { grid-template-columns: 1.2fr 1fr; }
+}
+
+@media (max-width: 359px) {
+  label { flex-direction: column; align-items: stretch; }
+  input, select { width: 100%; }
+  nav a::after { display: none; }
+}
+
+@media (max-height: 500px) {
+  .home { padding-block: 14px; }
+  .logo b { font-size: 46px; }
+  .logo img { width: 75px; }
+  .home p { margin: 12px 0; }
+  nav { padding-top: 12px; gap: 10px; }
+  nav a { padding-block: 8px; }
+}
+

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar-IQ" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مكتب ومصور ارتقاء | حاسبة الاستنساخ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header>
+      <strong>مكتب ومصور <b>ارتقاء</b></strong>
+      <a href="index.html">الرئيسية ←</a>
+    </header>
+    <h1>حاسبة الاستنساخ</h1>
+    <form id="calculator">
+      <label>عدد الصفحات بالنسخة
+        <input id="pages" type="number" inputmode="numeric" min="1" required placeholder="مثلاً 20">
+      </label>
+      <label>عدد النسخ
+        <input id="copies" type="number" inputmode="numeric" min="1" required value="1">
+      </label>
+      <label>الطباعة
+        <select id="sides">
+          <option value="1">وجه واحد</option>
+          <option value="2">وجهين</option>
+        </select>
+      </label>
+      <label>سعر الوجه (د.ع)
+        <input id="price" type="number" inputmode="numeric" min="1" required value="50">
+      </label>
+      <label>تجليد النسخة (د.ع)
+        <input id="binding" type="number" inputmode="numeric" min="0" placeholder="بدون تجليد">
+      </label>
+      <label>المدفوع (د.ع)
+        <input id="paid" type="number" inputmode="numeric" min="0" placeholder="اختياري">
+      </label>
+      <div class="actions">
+        <button type="submit">احسب الكلفة</button>
+        <button type="reset">حساب جديد</button>
+      </div>
+      <output id="total" aria-live="polite"></output>
+    </form>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
