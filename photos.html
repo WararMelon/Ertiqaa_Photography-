@@ -3,39 +3,56 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>مكتب ومصور ارتقاء | طباعة الصور</title>
-  <link rel="stylesheet" href="style.css">
+  <title>طباعة الصور | مكتب ومصور ارتقاء</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/camera.svg" alt="شعار الكاميرا">
+      <span>مكتب ومصور <b>ارتقاء</b></span>
+    </a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">اتصل بنا</a>
+    </nav>
+  </header>
+
   <main>
-    <header>
-      <strong>مكتب ومصور <b>ارتقاء</b></strong>
-      <a href="index.html">الرئيسية ←</a>
-    </header>
-    <h1>طباعة الصور</h1>
-    <form id="photos">
-      <label>قياس الصورة (سم)
-        <select id="size" dir="ltr">
-          <option value="250">4 × 6</option>
-          <option value="500" selected>10 × 15</option>
-          <option value="1000">15 × 20</option>
-          <option value="2000">20 × 30</option>
-        </select>
-      </label>
-      <label>عدد الصور
-        <input id="count" type="number" inputmode="numeric" min="1" required value="1">
-      </label>
-      <label>سعر الصورة (د.ع)
-        <input id="price" type="number" inputmode="numeric" min="1" required value="500">
-      </label>
-      <small>الأسعار تقريبية، تگدر تعدّل السعر حسب القياس.</small>
-      <div class="actions">
-        <button type="submit">احسب الكلفة</button>
-        <button type="reset">حساب جديد</button>
-      </div>
-      <output id="total" aria-live="polite"></output>
-    </form>
+    <section class="calculator">
+      <h1>طباعة الصور</h1>
+      <form id="photos">
+        <label>قياس الصورة (سم)
+          <select id="size" dir="ltr">
+            <option value="250">4 × 6</option>
+            <option value="500" selected>10 × 15</option>
+            <option value="1000">15 × 20</option>
+            <option value="2000">20 × 30</option>
+          </select>
+        </label>
+        <label>عدد الصور
+          <input id="count" type="number" inputmode="numeric" min="1" required value="1">
+        </label>
+        <label>سعر الصورة (د.ع)
+          <input id="price" type="number" inputmode="numeric" min="1" required value="500">
+        </label>
+        <small>الأسعار تقريبية، تگدر تعدّل السعر حسب القياس.</small>
+        <div class="actions">
+          <button type="submit">احسب الكلفة</button>
+          <button type="reset">حساب جديد</button>
+        </div>
+        <output id="total" aria-live="polite"></output>
+      </form>
+    </section>
   </main>
-  <script src="photos.js"></script>
+
+  <footer>
+    <span>بابل، مركز الحلة، باب الحسين</span>
+    <span>الدوام صباحاً ومساءً</span>
+    <a href="tel:+9647866437861" dir="ltr">+964 786 643 7861</a>
+    <a href="https://t.me/MJ6WM">تليگرام <bdi dir="ltr">@MJ6WM</bdi></a>
+  </footer>
+  <script src="js/photos.js"></script>
 </body>
 </html>

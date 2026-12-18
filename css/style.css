@@ -1,0 +1,268 @@
+@font-face {
+  font-family: Aref;
+  src: url("../fonts/aref.woff2");
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: Tajawal;
+  src: url("../fonts/tajawal.woff2");
+}
+
+@font-face {
+  font-family: Tajawal;
+  src: url("../fonts/tajawal-bold.woff2");
+  font-weight: bold;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #fffdf5;
+  color: #144e48;
+  font: 18px/1.65 Tajawal, Tahoma, sans-serif;
+}
+
+header, main {
+  width: min(1060px, 92%);
+  margin: auto;
+}
+
+header, nav, .brand, footer {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+header {
+  margin-block: 0;
+  justify-content: space-between;
+  padding: 18px 0;
+  border-bottom: 1px solid #afc7ba;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 5px;
+}
+
+header a, .options a, .button {
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.brand { gap: 10px; }
+.brand img { width: 58px; }
+b { font: bold 38px/1 Aref, serif; }
+
+nav a {
+  padding: 8px 0;
+  border-bottom: 3px solid transparent;
+}
+
+nav a:hover, nav a[aria-current] {
+  border-color: #e18a37;
+}
+
+main {
+  padding: 32px 0;
+}
+
+.hero, .split, .options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 5%;
+}
+
+.hero {
+  padding: 28px 5%;
+  background: #e5f0e7;
+  border-radius: 10px;
+}
+
+.art {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: auto;
+}
+
+h1, h2, p {
+  margin: 0 0 14px;
+}
+
+h1 { font-size: 36px; }
+h2 { font-size: 25px; }
+.hero h1 b { font-size: 78px; }
+.hero p { font-size: 20px; }
+.hero .location { font-size: 16px; font-weight: bold; }
+
+.button, button {
+  display: inline-block;
+  background: #144e48;
+  border: 1px solid #144e48;
+  color: white;
+  font: inherit;
+  font-weight: bold;
+  padding: 9px 24px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.button:hover, button:hover { background: #23675f; }
+
+.services { margin-top: 28px; }
+.options { gap: 20px; }
+
+.options a {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  border: 1px solid #8eada1;
+  border-radius: 8px;
+  padding: 18px 24px;
+  font-size: 21px;
+}
+
+.options img { width: 52px; }
+.options a::after { content: "←"; margin-right: auto; }
+.options a:hover, button[type="reset"]:hover { background: #ffedcf; }
+
+small {
+  display: block;
+  font-weight: normal;
+  font-size: 16px;
+  color: #46645d;
+}
+
+footer {
+  background: #144e48;
+  color: white;
+  padding: 22px 4%;
+  font-size: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+ul { padding-right: 22px; }
+.details a { display: inline-block; margin-right: 8px; }
+.details h2 { margin-top: 30px; }
+
+.calculator, #contact {
+  padding: 28px;
+  background: #e5f0e7;
+  border-radius: 10px;
+}
+
+.calculator {
+  max-width: 530px;
+  margin: auto;
+}
+
+.calculator h1 { font-size: 27px; }
+
+label {
+  display: block;
+  margin-bottom: 12px;
+}
+
+input, select, textarea {
+  display: block;
+  padding: 8px;
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #729387;
+  border-radius: 5px;
+  width: 100%;
+  min-height: 46px;
+}
+
+textarea { resize: vertical; }
+#contact button { width: 100%; margin-top: 12px; }
+
+.calculator label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.calculator input, select {
+  width: 44%;
+  min-width: 0;
+  text-align: center;
+}
+
+input[type="number"] { direction: ltr; }
+
+.actions {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.actions button { padding-inline: 6px; }
+
+button[type="reset"] {
+  background: transparent;
+  color: #144e48;
+}
+
+output:not(:empty) {
+  display: block;
+  margin-top: 18px;
+  border-top: 2px dashed #92aba4;
+  padding-top: 12px;
+  white-space: pre-line;
+  text-align: center;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+:focus-visible {
+  outline: 3px solid #ad5a09;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .hero h1 { font-size: 28px; }
+  .hero h1 b { font-size: 58px; }
+  .hero p { font-size: 18px; }
+  .options a { padding: 14px; gap: 10px; }
+  footer { gap: 12px 22px; }
+}
+
+@media (max-width: 720px) {
+  body { font-size: 16px; }
+  header, footer { flex-direction: column; gap: 6px; padding: 14px 0; }
+  .brand img { width: 48px; }
+  nav { gap: 24px; }
+  main { padding: 20px 0; max-width: 520px; }
+  .hero, .split, .options { grid-template-columns: 100%; gap: 16px; }
+  .hero { text-align: center; padding: 20px 12px; }
+  .hero .art { max-width: 255px; }
+  .hero h1 { font-size: 24px; }
+  .hero h1 b { font-size: 50px; }
+  h1 { font-size: 28px; }
+  h2 { font-size: 22px; }
+  .options img { width: 40px; }
+  .options a { font-size: 18px; }
+  .calculator, #contact { padding: 16px; }
+  .details h2 { margin-top: 16px; }
+  .actions { grid-template-columns: 1.2fr 1fr; }
+}
+
+@media (max-width: 359px) {
+  .calculator label { flex-direction: column; align-items: stretch; }
+  .calculator input, select { width: 100%; }
+  .options a::after { display: none; }
+}

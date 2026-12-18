@@ -3,45 +3,62 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>مكتب ومصور ارتقاء | حاسبة الاستنساخ</title>
-  <link rel="stylesheet" href="style.css">
+  <title>حاسبة الاستنساخ | مكتب ومصور ارتقاء</title>
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/camera.svg" alt="شعار الكاميرا">
+      <span>مكتب ومصور <b>ارتقاء</b></span>
+    </a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">اتصل بنا</a>
+    </nav>
+  </header>
+
   <main>
-    <header>
-      <strong>مكتب ومصور <b>ارتقاء</b></strong>
-      <a href="index.html">الرئيسية ←</a>
-    </header>
-    <h1>حاسبة الاستنساخ</h1>
-    <form id="calculator">
-      <label>عدد الصفحات بالنسخة
-        <input id="pages" type="number" inputmode="numeric" min="1" required placeholder="مثلاً 20">
-      </label>
-      <label>عدد النسخ
-        <input id="copies" type="number" inputmode="numeric" min="1" required value="1">
-      </label>
-      <label>الطباعة
-        <select id="sides">
-          <option value="1">وجه واحد</option>
-          <option value="2">وجهين</option>
-        </select>
-      </label>
-      <label>سعر الوجه (د.ع)
-        <input id="price" type="number" inputmode="numeric" min="1" required value="50">
-      </label>
-      <label>تجليد النسخة (د.ع)
-        <input id="binding" type="number" inputmode="numeric" min="0" placeholder="بدون تجليد">
-      </label>
-      <label>المدفوع (د.ع)
-        <input id="paid" type="number" inputmode="numeric" min="0" placeholder="اختياري">
-      </label>
-      <div class="actions">
-        <button type="submit">احسب الكلفة</button>
-        <button type="reset">حساب جديد</button>
-      </div>
-      <output id="total" aria-live="polite"></output>
-    </form>
+    <section class="calculator">
+      <h1>حاسبة الاستنساخ</h1>
+      <form id="calculator">
+        <label>عدد الصفحات بالنسخة
+          <input id="pages" type="number" inputmode="numeric" min="1" required placeholder="مثلاً 20">
+        </label>
+        <label>عدد النسخ
+          <input id="copies" type="number" inputmode="numeric" min="1" required value="1">
+        </label>
+        <label>الطباعة
+          <select id="sides">
+            <option value="1">وجه واحد</option>
+            <option value="2">وجهين</option>
+          </select>
+        </label>
+        <label>سعر الوجه (د.ع)
+          <input id="price" type="number" inputmode="numeric" min="1" required value="50">
+        </label>
+        <label>تجليد النسخة (د.ع)
+          <input id="binding" type="number" inputmode="numeric" min="0" placeholder="بدون تجليد">
+        </label>
+        <label>المدفوع (د.ع)
+          <input id="paid" type="number" inputmode="numeric" min="0" placeholder="اختياري">
+        </label>
+        <div class="actions">
+          <button type="submit">احسب الكلفة</button>
+          <button type="reset">حساب جديد</button>
+        </div>
+        <output id="total" aria-live="polite"></output>
+      </form>
+    </section>
   </main>
-  <script src="script.js"></script>
+
+  <footer>
+    <span>بابل، مركز الحلة، باب الحسين</span>
+    <span>الدوام صباحاً ومساءً</span>
+    <a href="tel:+9647866437861" dir="ltr">+964 786 643 7861</a>
+    <a href="https://t.me/MJ6WM">تليگرام <bdi dir="ltr">@MJ6WM</bdi></a>
+  </footer>
+  <script src="js/copy.js"></script>
 </body>
 </html>

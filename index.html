@@ -4,25 +4,52 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>مكتب ومصور ارتقاء</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <main class="home">
-    <h1 class="logo">
-      <img src="images/camera.svg" alt="">
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/camera.svg" alt="شعار الكاميرا">
       <span>مكتب ومصور <b>ارتقاء</b></span>
-    </h1>
-    <p>اختار الخدمة لحساب الكلفة</p>
-    <nav>
-      <a href="copy.html">
-        <img src="images/paper.svg" alt="">
-        <span>الاستنساخ<small>طباعة مستندات وتجليد</small></span>
-      </a>
-      <a href="photos.html">
-        <img src="images/photo.svg" alt="">
-        <span>طباعة الصور<small>صور شخصية وصور ألبوم</small></span>
-      </a>
+    </a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="index.html" aria-current="page">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">اتصل بنا</a>
     </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <p class="location">باب الحسين، الحلة · منذ 2020</p>
+        <h1>مكتب ومصور <b>ارتقاء</b></h1>
+        <p>نصوّر للمعاملات، نطبع صورك ونجهّز بحوثك وملازمك من الطباعة إلى التجليد.</p>
+        <a class="button" href="contact.html">تواصل ويانا</a>
+      </div>
+      <img class="art" src="images/studio.svg" alt="رسم لكاميرا وصورة مطبوعة لنخيل على ضفة نهر ودفتر مجلّد">
+    </section>
+
+    <section class="services">
+      <h2>احسب كلفة طلبك</h2>
+      <div class="options">
+        <a href="copy.html">
+          <img src="images/paper.svg" alt="مستندات">
+          <span>الاستنساخ والتجليد<small>حسب عدد الصفحات والنسخ</small></span>
+        </a>
+        <a href="photos.html">
+          <img src="images/photo.svg" alt="صورة مطبوعة">
+          <span>طباعة الصور<small>حسب القياس وعدد الصور</small></span>
+        </a>
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <span>بابل، مركز الحلة، باب الحسين</span>
+    <span>الدوام صباحاً ومساءً</span>
+    <a href="tel:+9647866437861" dir="ltr">+964 786 643 7861</a>
+    <a href="https://t.me/MJ6WM">تليگرام <bdi dir="ltr">@MJ6WM</bdi></a>
+  </footer>
 </body>
 </html>

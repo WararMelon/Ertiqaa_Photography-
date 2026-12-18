@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ar-IQ" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>اتصل بنا | مكتب ومصور ارتقاء</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">
+      <img src="images/camera.svg" alt="شعار الكاميرا">
+      <span>مكتب ومصور <b>ارتقاء</b></span>
+    </a>
+    <nav aria-label="التنقل الرئيسي">
+      <a href="index.html">الرئيسية</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html" aria-current="page">اتصل بنا</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="split">
+      <div class="details">
+        <h1>اتصل بنا</h1>
+        <p>للاستفسار عن الأسعار أو تجهيز طلبك، اتصل بينا أو راسلنا على تليگرام.</p>
+        <h2>عنوان المكتب</h2>
+        <p>بابل، مركز الحلة، باب الحسين<br>نستقبلكم صباحاً ومساءً</p>
+        <p>الهاتف <a href="tel:+9647866437861" dir="ltr">+964 786 643 7861</a></p>
+        <p>تليگرام <a href="https://t.me/MJ6WM" dir="ltr">@MJ6WM</a></p>
+      </div>
+
+      <form id="contact">
+        <h2>اكتب رسالتك</h2>
+        <label>الاسم
+          <input id="sender" type="text" autocomplete="name" maxlength="60" required>
+        </label>
+        <label>البريد الإلكتروني
+          <input id="email" type="email" dir="ltr" autocomplete="email" maxlength="100" required>
+        </label>
+        <label>الموضوع
+          <input id="subject" type="text" maxlength="80" required>
+        </label>
+        <label>الرسالة
+          <textarea id="message" rows="4" maxlength="500" required></textarea>
+        </label>
+        <small>يفتح تليگرام ببياناتك ورسالتك كمسوّدة. راجعها واضغط إرسال هناك.</small>
+        <button type="submit">متابعة الإرسال عبر تليگرام</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <span>بابل، مركز الحلة، باب الحسين</span>
+    <span>الدوام صباحاً ومساءً</span>
+    <a href="tel:+9647866437861" dir="ltr">+964 786 643 7861</a>
+    <a href="https://t.me/MJ6WM">تليگرام <bdi dir="ltr">@MJ6WM</bdi></a>
+  </footer>
+  <script src="js/contact.js"></script>
+</body>
+</html>
