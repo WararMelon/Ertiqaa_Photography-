@@ -1,0 +1,32 @@
+مصادر صور قسم "من أعمالنا"
+================================
+
+الصور الفوتوغرافية من Unsplash (رخصة Unsplash: مسموح استخدامها مجاناً حتى تجارياً بدون ذكر المصدر):
+https://unsplash.com/license
+
+id-camera.jpg     https://unsplash.com/photos/black-dslr-camera-on-white-wooden-fence-qLsHC1h48Oc
+id-omar.jpg       https://unsplash.com/photos/man-in-black-crew-neck-shirt-NsgaZhu-w2w
+id-mustafa.jpg    https://unsplash.com/photos/a-man-with-a-beard-and-a-black-hoodie-CeHpBSJOW2s
+id-bilia.jpg      https://unsplash.com/photos/womans-face-T6Md8D0s9ts
+pr-ishtar.jpg     https://unsplash.com/photos/a-large-blue-gate-with-horses-painted-on-it-6GLrw-5_OqA
+pr-river.jpg      https://unsplash.com/photos/boat-sailing-on-river-during-daytime-2Rn7ExJwesM
+pr-baghdad.jpg    https://unsplash.com/photos/a-bird-flying-over-a-body-of-water-ssjyakOJldQ
+pr-mudhif.jpg     https://unsplash.com/photos/a-building-sitting-on-the-edge-of-a-body-of-water-OrvIn14I-_0
+pr-ur.jpg         https://unsplash.com/photos/a-large-stone-structure-sitting-in-the-middle-of-a-desert-m_BCk7v2BFw
+pr-palms.jpg      https://unsplash.com/photos/a-palm-tree-is-standing-next-to-a-brick-wall-MG0LxP-DSbE
+pa-market.jpg     https://unsplash.com/photos/a-man-standing-next-to-a-table-full-of-books-hg26P7Bwh_A
+pa-books.jpg      https://unsplash.com/photos/a-row-of-books-sitting-on-top-of-a-wooden-table-ZeMxbrr56ZQ
+pa-stack.jpg      https://unsplash.com/photos/stack-of-papers-V29UWcALNko
+bd-spiral.jpg     https://unsplash.com/photos/spiral-bound-notebook-with-fanned-pages-HwbrTp8hCS8
+bd-coil.jpg       https://unsplash.com/photos/a-close-up-of-a-book-on-a-table-5FkJmqoAeAk
+bd-notebook.jpg   https://unsplash.com/photos/white-spiral-notebook-aqsbjFKr2rA
+st-kiosk.jpg      https://unsplash.com/photos/a-book-stand-in-front-of-a-brick-building-qp2NFglWOvM
+st-pens.jpg       https://unsplash.com/photos/rows-of-colorful-pens-and-pencils-neatly-organized-on-display-ddAn2tozJvk
+st-supplies.jpg   https://unsplash.com/photos/stationery-supplies-on-green-surface-7_bz84zOU7g
+
+لقطات شاشة من المواقع الرسمية (أُخذت بتاريخ 20 كانون الأول 2026):
+ol-ur.jpg            https://ur.gov.iq/
+ol-ur-personal.jpg   https://ur.gov.iq/index/cat-service/10042
+ol-nid.jpg           https://www.nid-moi.gov.iq/?page=4
+ol-mazalti.jpg       https://spa.gov.iq/umbrella/
+ol-qadim.jpg         https://dirasat.mohesr.gov.iq/
